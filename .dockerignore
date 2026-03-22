@@ -1,0 +1,76 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+node_modules
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__
+.pytest_cache
+.coverage
+.mypy_cache
+venv
+env
+.venv
+
+# Build artifacts
+build
+dist
+.next
+out
+*.egg-info
+
+# Documentation
+docs
+*.md
+README
+
+# CI/CD
+.github
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# Testing
+tests
+.test
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Pre-commit
+.pre-commit-config.yaml
+.pre-commit-config.yaml.bak
+
+# Docker
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+.docker
+
+# Misc
+LICENSE
+.dockerignore
+.gitattributes
+.editorconfig
