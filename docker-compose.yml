@@ -51,6 +51,25 @@ services:
       - stock-dashboard-network
     restart: unless-stopped
 
+  # Chrome DevTools MCP Server for Browser Automation
+  # Optional: Uncomment to enable browser automation capabilities
+  # mcp-server:
+  #   image: node:20-slim
+  #   container_name: stock-dashboard-mcp-server
+  #   working_dir: /app
+  #   command: npx -y chrome-devtools-mcp@latest --headless --browser-url=http://127.0.0.1:9222
+  #   ports:
+  #     - "3334:3334"
+  #   environment:
+  #     - NODE_ENV=development
+  #   depends_on:
+  #     - frontend
+  #   networks:
+  #     - stock-dashboard-network
+  #   restart: unless-stopped
+  #   profiles:
+  #     - automation
+
 networks:
   stock-dashboard-network:
     driver: bridge
