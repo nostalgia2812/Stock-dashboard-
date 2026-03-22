@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/nostalgia2812/Stock-dashboard-/wiki
+    about: Visit our wiki for usage and setup guides
+  - name: Discussions
+    url: https://github.com/nostalgia2812/Stock-dashboard-/discussions
+    about: Ask questions and discuss with the community
